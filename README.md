@@ -1,6 +1,6 @@
 # POC 2: Face movement driving a 2D character (THA4 + MediaPipe)
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dgamketelaars-star/POC-2-Face-movement-2D-THA4-MediaPipe-/blob/main/poc2_face_to_character.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dgamketelaars-star/poc-face-to-2d-character/blob/main/poc2_face_to_character.ipynb)
 
 A proof of concept that animates a single static 2D character image with a real person's face
 movements: blinking, mouth movement, eyebrows and head turns. There is no manual rigging and no
